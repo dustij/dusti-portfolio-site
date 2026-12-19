@@ -107,20 +107,21 @@ function FocusAreas() {
     <Container className="mt-24 sm:mt-32 lg:mt-40">
       <FadeIn>
         <GridList>
-          <GridListItem title="CRM integrations">
-            Make-based automations, webhooks, API configuration, field mapping,
-            and data flows that support internal teams and advisor-facing
-            platforms.
+          <GridListItem title="Custom applications">
+            Internal tools built end to end, from scoping requirements and
+            choosing the architecture through testing, deployment, and ongoing
+            support, including custom apps embedded in the GoHighLevel
+            marketplace.
           </GridListItem>
-          <GridListItem title="Application development">
-            Next.js, TypeScript, MySQL, MariaDB, Java, and occasional mobile
-            app work built around useful workflows, clear interfaces, and
-            reliable behavior.
+          <GridListItem title="Serverless and integrations">
+            Node.js and TypeScript services on AWS Lambda and API Gateway, with
+            REST APIs, webhooks, and OAuth connecting platforms securely,
+            monitored so failures get caught and fixed quickly.
           </GridListItem>
-          <GridListItem title="Systems troubleshooting">
-            A practical operations mindset from production equipment, app
-            development, and integration debugging: isolate the issue, test the
-            fix, and document what changed.
+          <GridListItem title="CRM and marketing platforms">
+            Custom connectors for multiple CRM platforms, including Salesforce,
+            plus direct-mail and marketing vendor APIs, Make automations, and
+            careful field mapping between systems.
           </GridListItem>
         </GridList>
       </FadeIn>
@@ -130,7 +131,7 @@ function FocusAreas() {
 
 export const metadata: Metadata = {
   description:
-    'Dusti Johnson is a CRM Integration Developer and Computer Information Science student building automations, applications, and practical software systems.',
+    'Dusti Johnson is a MarTech Solutions Engineer and Computer Information Science student building custom applications, AWS serverless services, and CRM integrations.',
 }
 
 export default async function Home() {
@@ -146,12 +147,13 @@ export default async function Home() {
               Dusti Johnson
             </p>
             <h1 className="mt-6 font-display text-5xl font-medium tracking-tight text-balance text-neutral-950 sm:text-7xl">
-              CRM Integration Developer building reliable automations and useful apps.
+              MarTech Solutions Engineer turning business problems into reliable apps and integrations.
             </h1>
             <p className="mt-6 text-xl text-neutral-600">
-              I design Make-based workflows, connect systems through APIs and
-              webhooks, and build TypeScript and SQL-backed applications with a
-              focus on clear data flow, careful testing, and documentation.
+              I take loosely defined problems and own the solution end to end:
+              TypeScript and Next.js applications, Node.js services on AWS
+              Lambda and API Gateway, and CRM and platform integrations built
+              with clear data flow, careful testing, and documentation.
             </p>
           </FadeIn>
           <FadeIn className="lg:col-span-5">

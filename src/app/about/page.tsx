@@ -30,14 +30,20 @@ function Capabilities() {
           </div>
         </FadeIn>
         <GridList className="mt-16">
-          <GridListItem title="Automation and integration" invert>
-            Designing Make scenarios, API and webhook flows, field mappings,
-            sandbox tests, and troubleshooting paths for CRM-connected systems.
+          <GridListItem title="Custom applications" invert>
+            Owning internal tools end to end, from requirements and architecture
+            through testing, deployment, and support, including custom apps
+            embedded in the GoHighLevel marketplace.
           </GridListItem>
-          <GridListItem title="Application development" invert>
-            Building Next.js, TypeScript, MySQL, MariaDB, Java, and SQL-backed
-            projects with practical interfaces, clear data models, and reliable
-            behavior.
+          <GridListItem title="Serverless and integrations" invert>
+            Node.js and TypeScript services on AWS Lambda and API Gateway, with
+            REST APIs, webhooks, OAuth, and monitoring that surfaces failures
+            before users notice them.
+          </GridListItem>
+          <GridListItem title="CRM and marketing platforms" invert>
+            Custom connectors for multiple CRM platforms, including Salesforce,
+            plus direct-mail and marketing vendor APIs, Make automations, and
+            field mappings tested in sandboxes first.
           </GridListItem>
           <GridListItem title="Clear communication" invert>
             Translating technical work into requirements, acceptance criteria,
@@ -53,7 +59,7 @@ function Capabilities() {
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'About Dusti Johnson, a CRM Integration Developer and Computer Information Science student focused on automations, applications, and reliable systems.',
+    'About Dusti Johnson, a MarTech Solutions Engineer and Computer Information Science student building custom applications, serverless services, and CRM integrations.',
 }
 
 export default async function About() {
@@ -66,25 +72,40 @@ export default async function About() {
         title="I build integrations and applications with the workflow in mind."
       >
         <p>
-          I’m Dusti Johnson, a CRM Integration Developer and Computer
-          Information Science student at Washburn University. My work combines
-          Make-based automation, CRM data flow, APIs, webhooks, and application
-          development.
+          I’m Dusti Johnson, a MarTech Solutions Engineer and Computer
+          Information Science student at Washburn University. I design, build,
+          and support custom software for internal teams and advisor-facing
+          platforms.
         </p>
         <div className="mt-10 max-w-2xl space-y-6 text-base">
           <p>
-            In my current role, I focus on building and maintaining automated
-            workflows that support internal teams and advisor-facing technology.
-            That means understanding requirements, mapping fields carefully,
-            configuring integrations, testing in sandboxes, monitoring for
-            failures, and documenting how each workflow behaves.
+            I was promoted from CRM Integration Developer into this role, and my
+            work has grown from configuring automations to owning solutions end
+            to end. Stakeholders bring me a problem; I scope the requirements,
+            choose the architecture, and build, test, deploy, and support the
+            result. That includes Node.js and TypeScript services on AWS Lambda
+            and API Gateway, custom apps embedded in the GoHighLevel
+            marketplace, and integrations with multiple CRM platforms and
+            marketing vendor APIs.
           </p>
           <p>
-            I also build software outside of CRM work: Next.js and TypeScript
-            demos, SQL-backed features, Java research tools, and some mobile app
-            projects. My background includes full-stack volunteer development at
-            Center for Supportive Communities, faculty-mentored research at
-            Washburn, and hands-on process troubleshooting in manufacturing.
+            I’m currently leading the build of a scalable CRM onboarding
+            platform with custom connectors, designed to cut the manual work of
+            connecting new CRMs.
+          </p>
+          <p>
+            I use AI-assisted development deliberately. I work in Claude Code
+            with skills and MCP servers to write specs, model domains with
+            domain-driven design, drive features test-first, and create
+            tickets, with CI running on GitHub Actions. I review all generated
+            code so that what ships stays lean, secure, and maintainable.
+          </p>
+          <p>
+            Outside of work, I build Flutter and Java projects for school and
+            volunteer work. My background includes full-stack volunteer
+            development at Center for Supportive Communities,
+            faculty-mentored research at Washburn, and hands-on process
+            troubleshooting in manufacturing.
           </p>
         </div>
       </PageIntro>
@@ -104,8 +125,8 @@ export default async function About() {
 
       <Container className="mt-16">
         <StatList>
-          <StatListItem value="01" label="CRM integration and automation" />
-          <StatListItem value="02" label="TypeScript and SQL-backed applications" />
+          <StatListItem value="01" label="Custom applications and integrations" />
+          <StatListItem value="02" label="TypeScript and AWS serverless" />
           <StatListItem value="03" label="Research, documentation, and support" />
         </StatList>
       </Container>

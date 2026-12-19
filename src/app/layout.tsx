@@ -5,7 +5,7 @@ import '@/styles/tailwind.css'
 export const metadata: Metadata = {
   title: {
     template: '%s - Dusti Johnson',
-    default: 'Dusti Johnson - CRM Integration Developer',
+    default: 'Dusti Johnson - MarTech Solutions Engineer',
   },
 }
 
